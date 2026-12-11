@@ -1125,8 +1125,8 @@
         <i class="fa-solid fa-cake-candles bakery-item"></i>
         <i class="fa-solid fa-cookie-bite bakery-item"></i>
         <i class="fa-solid fa-ice-cream bakery-item"></i>
-        <i class="fa-solid fa-croissant bakery-item"></i>
-        <i class="fa-solid fa-candy bakery-item"></i>
+        <i class="fa-solid fa-bread-slice bakery-item"></i>
+        <i class="fa-solid fa-candy-cane bakery-item"></i>
         <i class="fa-solid fa-stroopwafel bakery-item"></i>
     </div>
 
@@ -1159,7 +1159,8 @@
                     <a href="#menu" class="nav-link" data-target="tortas">Tortas</a>
                     <a href="#menu" class="nav-link" data-target="cupcakes">Cupcakes</a>
                     <a href="#menu" class="nav-link" data-target="tradicional">Gelatinas</a>
-                    <a href="#contacto" class="nav-link">Contacto</a>
+                    <a href="#menu" class="nav-link" data-target="berlinesas">Berlinesas</a>
+<a href="#contacto" class="nav-link">Contacto</a>
                 </nav>
 
                 <div class="nav-actions">
@@ -1223,7 +1224,8 @@
             </div>
         </section>
 
-            <div class="section-head" id="menu">
+            <main>
+<div class="section-head" id="menu">
                 <p class="section-eyebrow">Hecho a pedido ♡</p>
                 <h2 class="section-title">Nuestros postres</h2>
                 <p class="section-sub">
@@ -1237,7 +1239,7 @@
             <section class="products-grid" aria-label="Catálogo de productos">
 
                 <!-- 1. Cheesecake -->
-                <article class="product-card" data-category="vaso" data-id="cheesecake" data-name="Cheesecake" data-price="100" data-image="22.jpeg">
+                <article class="product-card" data-category="vaso" data-id="cheesecake" data-name="Cheesecake de Oreo" data-price="100" data-image="22.jpeg">
                     <span class="badge">Nuevo</span>
                     <div class="product-image-container">
                         <div class="product-gallery">
@@ -1255,8 +1257,8 @@
                         <div class="price-tag">C$100</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Cheesecake de orio</h3>
-                        <p class="product-desc">Cremoso cheesecake de orio artesanal con trocitos de galleta de chocolate, servido en práctico vaso para disfrutar en cualquier momento.</p>
+                        <h3 class="product-title">Cheesecake de Oreo</h3>
+                        <p class="product-desc">Cremoso cheesecake de Oreo artesanal con trocitos de galleta de chocolate, servido en práctico vaso para disfrutar en cualquier momento.</p>
                         <div class="card-actions">
                             <div class="qty-stepper" role="group" aria-label="Cantidad de Cheesecake">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
@@ -1269,7 +1271,7 @@
                 </article>
 
                 <!-- 2. Fresas con Chocolate -->
-                <article class="product-card" data-category="vaso" data-id="fresas-chocolate" data-name="Fresas con Chocolate" data-price="100" data-image="23.jpeg">
+                <article class="product-card" data-category="vaso" data-id="fresas-chocolate" data-name="Fresas con Chocolate" data-price="150" data-image="23.jpeg">
                     <span class="badge">Nuevo</span>
                     <div class="product-image-container">
                         <div class="product-gallery">
@@ -1335,13 +1337,13 @@
                 </article>
 
                 <!-- 4. Gelatina de Durazno (vaso) -->
-                <article class="product-card" data-category="vaso" data-id="gelatina-durazno-vaso" data-name="Gelatina de Durazno" data-price="120" data-image="20.1.jpeg">
+                <article class="product-card" data-category="vaso" data-id="gelatina-durazno-vaso" data-name="Gelatina de Durazno en Vaso" data-price="120" data-image="20.1.jpeg">
                     <span class="badge">Nuevo</span>
                     <div class="product-image-container">
                         <div class="product-gallery">
                             <div class="gallery-track">
-                                <img src="20.1.jpeg" alt="Gelatina de Durazno">
-                                <img src="20.jpeg" alt="Gelatina de Durazno - detalle" loading="lazy">
+                                <img src="20.1.jpeg" alt="Gelatina de Durazno en Vaso">
+                                <img src="20.jpeg" alt="Gelatina de Durazno en Vaso - detalle" loading="lazy">
                             </div>
                             <button type="button" class="gallery-btn prev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
                             <button type="button" class="gallery-btn next" aria-label="Siguiente imagen"><i class="fa-solid fa-chevron-right"></i></button>
@@ -1353,10 +1355,10 @@
                         <div class="price-tag">C$120</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Gelatina de Durazno</h3>
+                        <h3 class="product-title">Gelatina de Durazno en Vaso</h3>
                         <p class="product-desc">Deliciosa gelatina de durazno. Compra una y te dan ganas de más. ¡Qué esperas!</p>
                         <div class="card-actions">
-                            <div class="qty-stepper" role="group" aria-label="Cantidad de Gelatina de Durazno">
+                            <div class="qty-stepper" role="group" aria-label="Cantidad de Gelatina de Durazno en Vaso">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
                                 <span class="qty-value">1</span>
                                 <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
@@ -1418,16 +1420,16 @@
                 </article>
 
                 <!-- 7. Pastel Artesanales -->
-                <article class="product-card" data-category="cupcakes" data-id="pastel-artesanales" data-name="Pastel Artesanales" data-price="500" data-image="19.jpeg">
+                <article class="product-card" data-category="tortas" data-id="pastel-artesanales" data-name="Pastel Artesanal" data-price="500" data-image="19.jpeg">
                     <div class="product-image-container">
-                        <img src="19.jpeg" alt="Pastel Artesanales" loading="lazy">
+                        <img src="19.jpeg" alt="Pastel Artesanal" loading="lazy">
                         <div class="price-tag">C$500</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Pastel Artesanales</h3>
+                        <h3 class="product-title">Pastel Artesanal</h3>
                         <p class="product-desc">Deliciosos pasteles decorados especialmente para celebrar. Disponibles en sabor chocolate y vainilla.</p>
                         <div class="card-actions">
-                            <div class="qty-stepper" role="group" aria-label="Cantidad de Pastel Artesanales">
+                            <div class="qty-stepper" role="group" aria-label="Cantidad de Pastel Artesanal">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
                                 <span class="qty-value">1</span>
                                 <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
@@ -1517,26 +1519,6 @@
                     </div>
                 </article>
 
-                <!-- 12. Torta de Chocolate con Crema -->
-                <article class="product-card" data-category="tortas" data-id="torta-chocolate-crema" data-name="Torta de Chocolate con Crema" data-price="150" data-image="4.jpeg">
-                    <div class="product-image-container">
-                        <img src="4.jpeg" alt="Torta de Chocolate con Crema" loading="lazy">
-                        <div class="price-tag">C$150</div>
-                    </div>
-                    <div class="product-info">
-                        <h3 class="product-title">Torta de Chocolate con Crema</h3>
-                        <p class="product-desc">Deliciosa base húmeda de chocolate cubierta con abundante y suave crema.</p>
-                        <div class="card-actions">
-                            <div class="qty-stepper" role="group" aria-label="Cantidad de Torta de Chocolate con Crema">
-                                <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
-                                <span class="qty-value">1</span>
-                                <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
-                            </div>
-                            <button type="button" class="btn-add"><i class="fa-solid fa-bag-shopping"></i> Agregar</button>
-                        </div>
-                    </div>
-                </article>
-
                 <!-- 13. Torta de Piña -->
                 <article class="product-card" data-category="tortas" data-id="torta-pina" data-name="Torta de Piña" data-price="150" data-image="5.jpeg">
                     <div class="product-image-container">
@@ -1598,14 +1580,14 @@
                 </article>
 
                 <!-- 16. Cupcakes Especiales (precio a consultar) -->
-                <article class="product-card" data-category="cupcakes" data-id="cupcakes-especiales" data-name="Cupcakes Especiales" data-image="8.jpeg">
+                <article class="product-card" data-category="cupcakes" data-min="8" data-id="cupcakes-especiales" data-name="Cupcakes Especiales" data-image="8.jpeg">
                     <div class="product-image-container">
                         <img src="8.jpeg" alt="Cupcakes Especiales" loading="lazy">
                         <div class="price-tag">Consultar</div>
                     </div>
                     <div class="product-info">
                         <h3 class="product-title">Cupcakes Especiales</h3>
-                        <p class="product-desc">Detalles llenos de amor. Disponibles en deliciosos sabores clásicos: Vainilla y Chocolate.</p>
+                        <p class="product-desc">Detalles llenos de amor en sabor vainilla o chocolate. Cantidad mínima: 8 unidades.</p>
                         <div class="card-actions">
                             <div class="qty-stepper" role="group" aria-label="Cantidad de Cupcakes Especiales">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
@@ -1657,17 +1639,17 @@
                     </div>
                 </article>
 
-                <article class="product-card" data-category="vaso" data-id="copa-wassby" data-name="Copa Wassby Especial" data-price="150" data-image="12.jpeg">
+                <article class="product-card" data-category="vaso" data-id="copa-wassby" data-name="Tres Leches en Vaso" data-price="150" data-image="12.jpeg">
                     <span class="badge">Nuevos colores</span>
                     <div class="product-image-container">
-                        <img src="12.jpeg" alt="Copa Wassby Especial" loading="lazy">
+                        <img src="12.jpeg" alt="Tres Leches en Vaso" loading="lazy">
                         <div class="price-tag">C$150</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Tres Leche en Vaso</h3>
+                        <h3 class="product-title">Tres Leches en Vaso</h3>
                         <p class="product-desc">Nuestra especialidad de bizcocho suave y crema deliciosa, el postre perfecto de la casa para llevar.</p>
                         <div class="card-actions">
-                            <div class="qty-stepper" role="group" aria-label="Cantidad de Copa Wassby Especial">
+                            <div class="qty-stepper" role="group" aria-label="Cantidad de Tres Leches en Vaso">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
                                 <span class="qty-value">1</span>
                                 <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
@@ -1678,13 +1660,13 @@
                 </article>
 
                 <!-- 20. Bandeja de Tres Leche Premium -->
-                <article class="product-card" data-category="vaso" data-id="bandeja-tres-leches" data-name="Bandeja de Tres Leche Premium" data-price="600" data-image="13.1.jpeg">
+                <article class="product-card" data-category="tortas" data-id="bandeja-tres-leches" data-name="Bandeja de Tres Leches Premium" data-price="600" data-image="13.1.jpeg">
                     <span class="badge">Nuevo</span>
                     <div class="product-image-container">
                         <div class="product-gallery">
                             <div class="gallery-track">
-                                <img src="13.1.jpeg" alt="Bandeja de Tres Leche Premium">
-                                <img src="13.jpeg" alt="Bandeja de Tres Leche - detalle" loading="lazy">
+                                <img src="13.1.jpeg" alt="Bandeja de Tres Leches Premium">
+                                <img src="13.jpeg" alt="Bandeja de Tres Leches - detalle" loading="lazy">
                             </div>
                             <button type="button" class="gallery-btn prev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
                             <button type="button" class="gallery-btn next" aria-label="Siguiente imagen"><i class="fa-solid fa-chevron-right"></i></button>
@@ -1696,10 +1678,10 @@
                         <div class="price-tag">C$600</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Bandeja de Tres Leche Premium</h3>
+                        <h3 class="product-title">Bandeja de Tres Leches Premium</h3>
                         <p class="product-desc">Una porción más grande de tres leches. ¡Delicioso, con solo verlo te dan ganas de más!</p>
                         <div class="card-actions">
-                            <div class="qty-stepper" role="group" aria-label="Cantidad de Bandeja de Tres Leche Premium">
+                            <div class="qty-stepper" role="group" aria-label="Cantidad de Bandeja de Tres Leches Premium">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
                                 <span class="qty-value">1</span>
                                 <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
@@ -1730,16 +1712,16 @@
                 </article>
 
                 <!-- 22. Gelatina de Durazno (tradicional) -->
-                <article class="product-card" data-category="tradicional" data-id="gelatina-durazno" data-name="Gelatina de Durazno" data-price="100" data-image="15.jpeg">
+                <article class="product-card" data-category="tradicional" data-id="gelatina-durazno" data-name="Gelatina de Durazno en Porción" data-price="100" data-image="15.jpeg">
                     <div class="product-image-container">
-                        <img src="15.jpeg" alt="Gelatina de Durazno" loading="lazy">
+                        <img src="15.jpeg" alt="Gelatina de Durazno en Porción" loading="lazy">
                         <div class="price-tag">C$100</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-title">Gelatina de Durazno</h3>
+                        <h3 class="product-title">Gelatina de Durazno en Porción</h3>
                         <p class="product-desc">Una porción dulce y sumamente suave, rebosante del delicioso y refrescante sabor a durazno.</p>
                         <div class="card-actions">
-                            <div class="qty-stepper" role="group" aria-label="Cantidad de Gelatina de Durazno">
+                            <div class="qty-stepper" role="group" aria-label="Cantidad de Gelatina de Durazno en Porción">
                                 <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
                                 <span class="qty-value">1</span>
                                 <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
@@ -1749,7 +1731,59 @@
                     </div>
                 </article>
 
-            </section>
+            <!-- Berlinesas -->
+<article class="product-card" data-category="berlinesas" data-id="berlinesas" data-name="Berlinesas" data-price="40" data-image="24.1.jpg">
+    <div class="product-image-container">
+        <img src="24.1.jpeg" alt="Berlinesas" loading="lazy">
+        <div class="price-tag">C$40</div>
+    </div>
+    <div class="product-info">
+        <h3 class="product-title">Berlinesas</h3>
+        <p class="product-desc">Suaves, esponjosas y doraditas, preparadas frescas a pedido. Perfectas para acompañar tu café.</p>
+        <div class="card-actions">
+            <div class="qty-stepper" role="group" aria-label="Cantidad de Berlinesas">
+                <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
+                <span class="qty-value">1</span>
+                <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
+            </div>
+            <button type="button" class="btn-add"><i class="fa-solid fa-bag-shopping"></i> Agregar</button>
+        </div>
+    </div>
+</article>
+
+<!-- 23. Tres Leche Triangular (NUEVO - con 2 fotos) -->
+<article class="product-card" data-category="tortas" data-id="tres-leche-triangular" data-name="Tres Leche Triangular" data-price="90" data-image="tres-leches-triangular-1.jpeg">
+    <span class="badge">Nuevo</span>
+    <div class="product-image-container">
+        <div class="product-gallery">
+            <div class="gallery-track">
+                <img src="25.jpeg" alt="Tres Leche Triangular - vista 1">
+                <img src="25.2.jpeg" alt="Tres Leche Triangular - vista 2" loading="lazy">
+            </div>
+            <button type="button" class="gallery-btn prev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" class="gallery-btn next" aria-label="Siguiente imagen"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="gallery-dots">
+                <button type="button" class="dot active" aria-label="Ir a imagen 1"></button>
+                <button type="button" class="dot" aria-label="Ir a imagen 2"></button>
+            </div>
+        </div>
+        <div class="price-tag">C$90</div>
+    </div>
+    <div class="product-info">
+        <h3 class="product-title">Tres Leche Triangular</h3>
+        <p class="product-desc">Deliciosa porción triangular de tres leches, suave, húmeda y con el toque perfecto de dulzura. ¡Ideal para endulzar tu día!</p>
+        <div class="card-actions">
+            <div class="qty-stepper" role="group" aria-label="Cantidad de Tres Leche Triangular">
+                <button type="button" class="qty-btn" data-step="-1" aria-label="Quitar una unidad">−</button>
+                <span class="qty-value">1</span>
+                <button type="button" class="qty-btn" data-step="1" aria-label="Añadir una unidad">+</button>
+            </div>
+            <button type="button" class="btn-add"><i class="fa-solid fa-bag-shopping"></i> Agregar</button>
+        </div>
+    </div>
+</article>
+
+</section>
 
             <!-- FRANJA DE BENEFICIOS -->
             <section class="perks" aria-label="Nuestros servicios">
@@ -1813,7 +1847,7 @@
                 </div>
             </div>
 
-            <p class="footer-bottom-text">&copy; <span id="current-year">Adios 2026, hola 2027</span> Wassby Sweet. Compra en tu lugar favorito. Derechos reservados</p>
+            <p class="footer-bottom-text">&copy; 2026 Wassby Sweet. ¡Adiós 2026, hola 2027! Compra en tu lugar favorito. Derechos reservados</p>
         </footer>
 
     </div>
@@ -1846,7 +1880,7 @@
 
         <footer class="cart-footer">
             <label class="cart-note-label" for="cart-note">Nota para tu pedido (opcional)</label>
-            <textarea id="cart-note" class="cart-note" rows="2" placeholder="Como desea tu Postre? "></textarea>
+            <textarea id="cart-note" class="cart-note" rows="2" placeholder="¿Cómo deseas tu postre?"></textarea>
 
             <div class="cart-total-row">
                 <span>Total</span>
@@ -2158,25 +2192,27 @@
                     return add;
                 }
 
-                function changeQty(id, delta) {
-                    var it = cart[id];
-                    if (!it) return;
-                    var next = it.qty + delta;
-                    if (next > MAX_QTY) {
-                        showToast('Máximo ' + MAX_QTY + ' unidades por producto');
-                        return;
-                    }
-                    if (next <= 0) {
-                        delete cart[id];
-                        showToast('Producto eliminado del carrito');
-                    } else {
-                        it.qty = next;
-                    }
-                    saveCart();
-                    renderCart();
-                }
+                function minDe(id) {
+    var c = document.querySelector('.product-card[data-id="' + id + '"]');
+    return (c && Number(c.getAttribute('data-min'))) || 1;
+}
 
-                function removeItem(id) {
+function changeQty(id, delta) {
+    var it = cart[id];
+    if (!it) return;
+    var next = it.qty + delta, min = minDe(id);
+    if (next > MAX_QTY) { showToast('Máximo ' + MAX_QTY + ' unidades por producto'); return; }
+    if (next < min) {
+        if (min > 1) { showToast('Mínimo ' + min + '. Usa la papelera para quitarlo'); return; }
+        delete cart[id];
+    } else {
+        it.qty = next;
+    }
+    saveCart();
+    renderCart();
+}
+
+function removeItem(id) {
                     if (!cart[id]) return;
                     var name = cart[id].name;
                     delete cart[id];
@@ -2192,17 +2228,18 @@
                     var minusBtn = stepper.querySelector('[data-step="-1"]');
                     var plusBtn = stepper.querySelector('[data-step="1"]');
                     var addBtn = card.querySelector('.btn-add');
-                    var qty = 1;
+                    var min = Number(card.getAttribute('data-min')) || 1;
+var qty = min;
 
                     function renderStepper() {
                         valueEl.textContent = qty;
-                        minusBtn.disabled = qty <= 1;
+                        minusBtn.disabled = qty <= min;
                         plusBtn.disabled = qty >= MAX_QTY;
                     }
                     renderStepper();
 
                     minusBtn.addEventListener('click', function () {
-                        if (qty > 1) { qty--; renderStepper(); }
+                        if (qty > min) { qty--; renderStepper(); }
                     });
                     plusBtn.addEventListener('click', function () {
                         if (qty < MAX_QTY) { qty++; renderStepper(); }
@@ -2278,48 +2315,53 @@
                     }
                 });
 
-                /* ---- Checkout: enviar todo por WhatsApp ---- */
-                checkoutBtn.addEventListener('click', function () {
-                    var items = cartItems();
-                    if (items.length === 0) return;
+                /* ---- Checkout: pedido detallado por WhatsApp ---- */
+checkoutBtn.addEventListener('click', function () {
+    var items = cartItems();
+    if (items.length === 0) return;
+    var t = totals();
+    var lines = ['¡Hola Wassby Sweet! 🧁 Quiero hacer este pedido:', ''];
 
-                    var lines = ['¡Hola Wassby Sweet! 🧁 Quiero hacerte un pedido:', ''];
+    items.forEach(function (it, i) {
+        lines.push('*' + (i + 1) + '. ' + it.name + '*');
+        lines.push('Cantidad: ' + it.qty);
+        if (it.price === null) {
+            lines.push('Precio: por confirmar');
+        } else {
+            lines.push('Precio unitario: ' + formatPrice(it.price));
+            lines.push('Subtotal: ' + formatPrice(it.price * it.qty));
+        }
+        lines.push('');
+    });
 
-                    items.forEach(function (it) {
-                        var line = '• ' + it.qty + ' × ' + it.name;
-                        if (it.price === null || it.price === undefined) {
-                            line += ' — precio por confirmar';
-                        } else {
-                            line += ' — ' + formatPrice(it.price) + ' c/u → ' + formatPrice(it.price * it.qty);
-                        }
-                        lines.push(line);
-                    });
+    lines.push('Total de unidades: ' + t.units);
+    lines.push('*TOTAL' + (t.hasUnknown ? ' PARCIAL' : '') + ': ' + formatPrice(t.total) + '*');
+    if (t.hasUnknown) lines.push('(Falta sumar los productos por confirmar)');
 
-                    var t = totals();
-                    lines.push('');
-                    lines.push('💰 Total: ' + formatPrice(t.total) +
-                        (t.hasUnknown ? ' (más artículos por confirmar)' : ''));
+    var note = noteEl.value.trim();
+    if (note) lines.push('', '📝 Nota: ' + note);
 
-                    var note = noteEl.value.trim();
-                    if (note) {
-                        lines.push('');
-                        lines.push('📝 Nota: ' + note);
-                    }
+    window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+});
 
-                    lines.push('');
-                    lines.push('Pedido realizado desde el catálogo web ✨');
+/* ---- Estado inicial ---- */
+Object.keys(cart).forEach(function (id) {
+    var card = document.querySelector('.product-card[data-id="' + id + '"]');
+    if (!card) { delete cart[id]; return; }
+    var p = card.getAttribute('data-price');
+    cart[id].name = card.getAttribute('data-name');
+    cart[id].price = p ? Number(p) : null;
+    cart[id].image = card.getAttribute('data-image');
+    cart[id].qty = Math.min(MAX_QTY, Math.max(minDe(id), cart[id].qty));
+});
+saveCart();
+renderCart();
 
-                    var url = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n'));
-                    window.open(url, '_blank');
-                });
-
-                /* ---- Estado inicial ---- */
-                renderCart();
 
                 /* ---- Atajos de teclado 1-5 para categorías ---- */
                 document.addEventListener('keydown', function (e) {
                     if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
-                    if (e.key >= '1' && e.key <= '5') {
+                    if (e.key >= '1' && e.key <= '6') {
                         var idx = parseInt(e.key, 10) - 1;
                         if (navLinks[idx]) navLinks[idx].click();
                     }
